@@ -146,9 +146,9 @@
             "m": 30
         },
         "interval": 30,
-        "format": "<span color='#7dc4e4'> </span>{used}",
+        "format": "<span color='#7dc4e4'>\ue266 </span>{used:0.2f}",
         "rotate": 0,
-        "format-alt": "<span color='#7dc4e4'> </span>{percentage}%",
+        "format-alt": "<span color='#7dc4e4'>\ue266 </span>{percentage}%",
         "max-length": 10,
         "tooltip": true,
         "tooltip-format": "\udb83\udf86 Memory usage: {percentage}%\n\ue266 Used: {used:0.2f}GB / {total:0.2f}GB\n\uf85a Available: {avail:0.2f}GB\n\uf233 Swap used: {swapUsed:0.2f}GB / {swapTotal:0.2f}GB ({swapPercentage}%)"
